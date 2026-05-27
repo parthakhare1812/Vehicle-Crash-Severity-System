@@ -1,0 +1,518 @@
+2026-05-26 13:54:41,325 | INFO | Loading AI Model...
+2026-05-26 13:54:44,029 | INFO | AI Model Loaded Successfully
+2026-05-26 13:55:30,910 | INFO | Registration attempt : user@example.com
+2026-05-26 13:56:01,015 | ERROR | Registration Error : localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a1558c8e57a488ca7775843, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-05-26 13:56:08,793 | INFO | Registration attempt : partha@gmail.com
+2026-05-26 13:56:31,787 | INFO | Login attempt : partha@gmail.com
+2026-05-26 13:56:38,959 | ERROR | Registration Error : localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a1558c8e57a488ca7775843, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-05-26 13:57:01,870 | ERROR | Login Error : localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a1558c8e57a488ca7775843, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-05-26 14:04:28,337 | INFO | Loading AI Model...
+2026-05-26 14:04:29,431 | INFO | AI Model Loaded Successfully
+2026-05-26 14:05:25,320 | INFO | Registration attempt : partha@gmail.com
+2026-05-26 14:05:25,540 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Partha\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-26 14:05:25,980 | INFO | New user registered : partha@gmail.com
+2026-05-26 14:05:53,735 | INFO | Login attempt : partha@gmail.com
+2026-05-26 14:05:54,069 | INFO | User login successful : partha@gmail.com
+2026-05-26 16:34:30,353 | INFO | Login attempt : parthakhare7@gmail.com
+2026-05-26 16:34:30,405 | WARNING | Invalid email login attempt : parthakhare7@gmail.com
+2026-05-26 16:34:46,397 | INFO | Login attempt : parthakhare7@gmail.com
+2026-05-26 16:34:46,658 | WARNING | Invalid email login attempt : parthakhare7@gmail.com
+2026-05-26 16:34:47,802 | INFO | Login attempt : parthakhare7@gmail.com
+2026-05-26 16:34:47,878 | WARNING | Invalid email login attempt : parthakhare7@gmail.com
+2026-05-26 16:37:49,746 | INFO | Registration attempt : partha@gmail.com
+2026-05-26 16:37:49,843 | WARNING | User already exists : partha@gmail.com
+2026-05-26 16:38:34,045 | INFO | Login attempt : partha@gmail.com
+2026-05-26 16:38:35,032 | INFO | User login successful : partha@gmail.com
+2026-05-26 16:44:12,864 | INFO | Loading AI Model...
+2026-05-26 16:44:16,415 | INFO | AI Model Loaded Successfully
+2026-05-26 16:55:02,188 | INFO | Loading AI Model...
+2026-05-26 16:55:06,404 | INFO | AI Model Loaded Successfully
+2026-05-26 16:55:27,904 | INFO | Loading AI Model...
+2026-05-26 16:55:29,630 | INFO | AI Model Loaded Successfully
+2026-05-26 16:58:10,261 | INFO | Loading AI Model...
+2026-05-26 16:58:13,792 | INFO | AI Model Loaded Successfully
+2026-05-26 16:59:02,505 | INFO | Login attempt : partha@gmail.com
+2026-05-26 16:59:04,104 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Partha\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-26 16:59:04,979 | INFO | User login successful : partha@gmail.com
+2026-05-26 16:59:06,615 | INFO | New WebSocket client connected
+2026-05-26 16:59:24,512 | WARNING | WebSocket client disconnected
+2026-05-26 16:59:26,571 | INFO | New WebSocket client connected
+2026-05-26 16:59:26,597 | INFO | New WebSocket client connected
+2026-05-26 16:59:26,627 | WARNING | WebSocket client disconnected
+2026-05-26 16:59:27,578 | WARNING | WebSocket client disconnected
+2026-05-26 16:59:29,627 | INFO | New WebSocket client connected
+2026-05-26 16:59:29,657 | INFO | New WebSocket client connected
+2026-05-26 16:59:29,692 | WARNING | WebSocket client disconnected
+2026-05-26 17:01:20,298 | WARNING | WebSocket client disconnected
+2026-05-26 17:03:03,396 | INFO | Loading AI Model...
+2026-05-26 17:03:05,541 | INFO | AI Model Loaded Successfully
+2026-05-26 17:06:49,353 | INFO | Loading AI Model...
+2026-05-26 17:06:51,319 | INFO | AI Model Loaded Successfully
+2026-05-26 17:06:51,340 | INFO | =======================================
+2026-05-26 17:06:51,341 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 17:06:51,341 | INFO | Enterprise Backend Running Successfully
+2026-05-26 17:06:51,341 | INFO | Realtime WebSocket System Active
+2026-05-26 17:06:51,341 | INFO | MongoDB Atlas Connected
+2026-05-26 17:06:51,342 | INFO | AI Monitoring Services Started
+2026-05-26 17:06:51,342 | INFO | =======================================
+2026-05-26 17:06:51,358 | INFO | Login attempt : partha@gmail.com
+2026-05-26 17:06:51,542 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Partha\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-26 17:06:51,941 | INFO | User login successful : partha@gmail.com
+2026-05-26 17:06:54,016 | INFO | New WebSocket client connected
+2026-05-26 17:06:57,015 | WARNING | WebSocket client disconnected
+2026-05-26 17:06:57,015 | WARNING | WebSocket Client Disconnected
+2026-05-26 17:06:57,120 | WARNING | =======================================
+2026-05-26 17:06:57,120 | WARNING | SMART ROAD SAFETY AI PLATFORM STOPPED
+2026-05-26 17:06:57,120 | WARNING | Closing Enterprise Services
+2026-05-26 17:06:57,120 | WARNING | =======================================
+2026-05-26 17:07:15,289 | INFO | Loading AI Model...
+2026-05-26 17:07:19,853 | INFO | AI Model Loaded Successfully
+2026-05-26 17:07:19,943 | INFO | =======================================
+2026-05-26 17:07:19,943 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 17:07:19,951 | INFO | Enterprise Backend Running Successfully
+2026-05-26 17:07:19,951 | INFO | Realtime WebSocket System Active
+2026-05-26 17:07:19,951 | INFO | MongoDB Atlas Connected
+2026-05-26 17:07:19,954 | INFO | AI Monitoring Services Started
+2026-05-26 17:07:19,954 | INFO | =======================================
+2026-05-26 17:12:06,355 | WARNING | =======================================
+2026-05-26 17:12:06,355 | WARNING | SMART ROAD SAFETY AI PLATFORM STOPPED
+2026-05-26 17:12:06,355 | WARNING | Closing Enterprise Services
+2026-05-26 17:12:06,355 | WARNING | =======================================
+2026-05-26 17:12:11,884 | INFO | Loading AI Model...
+2026-05-26 17:12:16,208 | INFO | AI Model Loaded Successfully
+2026-05-26 17:12:16,274 | INFO | =======================================
+2026-05-26 17:12:16,274 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 17:12:16,274 | INFO | Enterprise Backend Running Successfully
+2026-05-26 17:12:16,282 | INFO | Realtime WebSocket System Active
+2026-05-26 17:12:16,282 | INFO | MongoDB Atlas Connected
+2026-05-26 17:12:16,282 | INFO | AI Monitoring Services Started
+2026-05-26 17:12:16,282 | INFO | =======================================
+2026-05-26 17:22:38,129 | INFO | Login attempt : partha@gmail.com
+2026-05-26 17:22:38,367 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Partha\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-26 17:22:39,239 | INFO | User login successful : partha@gmail.com
+2026-05-26 17:22:40,865 | INFO | New WebSocket client connected
+2026-05-26 17:22:40,888 | INFO | New WebSocket client connected
+2026-05-26 17:22:40,992 | WARNING | WebSocket client disconnected
+2026-05-26 17:22:40,996 | WARNING | WebSocket Client Disconnected
+2026-05-26 17:24:40,556 | WARNING | WebSocket client disconnected
+2026-05-26 17:24:40,556 | WARNING | WebSocket Client Disconnected
+2026-05-26 17:24:40,663 | WARNING | =======================================
+2026-05-26 17:24:40,663 | WARNING | SMART ROAD SAFETY AI PLATFORM STOPPED
+2026-05-26 17:24:40,663 | WARNING | Closing Enterprise Services
+2026-05-26 17:24:40,663 | WARNING | =======================================
+2026-05-26 17:24:47,309 | INFO | Loading AI Model...
+2026-05-26 17:24:50,624 | INFO | AI Model Loaded Successfully
+2026-05-26 17:24:50,654 | INFO | =======================================
+2026-05-26 17:24:50,654 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 17:24:50,654 | INFO | Enterprise Backend Running Successfully
+2026-05-26 17:24:50,654 | INFO | Realtime WebSocket System Active
+2026-05-26 17:24:50,654 | INFO | MongoDB Atlas Connected
+2026-05-26 17:24:50,654 | INFO | AI Monitoring Services Started
+2026-05-26 17:24:50,654 | INFO | =======================================
+2026-05-26 17:24:50,666 | WARNING | =======================================
+2026-05-26 17:24:50,666 | WARNING | SMART ROAD SAFETY AI PLATFORM STOPPED
+2026-05-26 17:24:50,666 | WARNING | Closing Enterprise Services
+2026-05-26 17:24:50,668 | WARNING | =======================================
+2026-05-26 17:24:55,369 | INFO | Loading AI Model...
+2026-05-26 17:24:58,628 | INFO | AI Model Loaded Successfully
+2026-05-26 17:24:58,645 | INFO | =======================================
+2026-05-26 17:24:58,645 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 17:24:58,645 | INFO | Enterprise Backend Running Successfully
+2026-05-26 17:24:58,645 | INFO | Realtime WebSocket System Active
+2026-05-26 17:24:58,645 | INFO | MongoDB Atlas Connected
+2026-05-26 17:24:58,645 | INFO | AI Monitoring Services Started
+2026-05-26 17:24:58,645 | INFO | =======================================
+2026-05-26 17:25:03,576 | WARNING | =======================================
+2026-05-26 17:25:03,577 | WARNING | SMART ROAD SAFETY AI PLATFORM STOPPED
+2026-05-26 17:25:03,577 | WARNING | Closing Enterprise Services
+2026-05-26 17:25:03,577 | WARNING | =======================================
+2026-05-26 17:25:07,605 | INFO | Loading AI Model...
+2026-05-26 17:25:11,965 | INFO | AI Model Loaded Successfully
+2026-05-26 17:25:11,994 | INFO | =======================================
+2026-05-26 17:25:11,998 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 17:25:11,998 | INFO | Enterprise Backend Running Successfully
+2026-05-26 17:25:11,998 | INFO | Realtime WebSocket System Active
+2026-05-26 17:25:11,998 | INFO | MongoDB Atlas Connected
+2026-05-26 17:25:11,999 | INFO | AI Monitoring Services Started
+2026-05-26 17:25:12,000 | INFO | =======================================
+2026-05-26 17:25:13,961 | WARNING | =======================================
+2026-05-26 17:25:13,961 | WARNING | SMART ROAD SAFETY AI PLATFORM STOPPED
+2026-05-26 17:25:13,961 | WARNING | Closing Enterprise Services
+2026-05-26 17:25:13,961 | WARNING | =======================================
+2026-05-26 17:25:18,015 | INFO | Loading AI Model...
+2026-05-26 17:25:22,404 | INFO | AI Model Loaded Successfully
+2026-05-26 17:25:22,440 | INFO | =======================================
+2026-05-26 17:25:22,440 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 17:25:22,440 | INFO | Enterprise Backend Running Successfully
+2026-05-26 17:25:22,445 | INFO | Realtime WebSocket System Active
+2026-05-26 17:25:22,445 | INFO | MongoDB Atlas Connected
+2026-05-26 17:25:22,445 | INFO | AI Monitoring Services Started
+2026-05-26 17:25:22,453 | INFO | =======================================
+2026-05-26 17:26:30,917 | WARNING | =======================================
+2026-05-26 17:26:30,917 | WARNING | SMART ROAD SAFETY AI PLATFORM STOPPED
+2026-05-26 17:26:30,917 | WARNING | Closing Enterprise Services
+2026-05-26 17:26:30,917 | WARNING | =======================================
+2026-05-26 17:26:37,141 | INFO | Loading AI Model...
+2026-05-26 17:26:39,540 | INFO | AI Model Loaded Successfully
+2026-05-26 17:26:45,800 | INFO | Loading AI Model...
+2026-05-26 17:26:50,082 | INFO | AI Model Loaded Successfully
+2026-05-26 17:33:28,520 | INFO | Loading AI Model...
+2026-05-26 17:33:31,867 | INFO | AI Model Loaded Successfully
+2026-05-26 17:33:36,147 | INFO | Loading AI Model...
+2026-05-26 17:33:40,671 | INFO | AI Model Loaded Successfully
+2026-05-26 17:42:32,732 | INFO | MongoDB Connected Successfully
+2026-05-26 17:42:54,492 | INFO | MongoDB Connected Successfully
+2026-05-26 17:43:39,375 | INFO | MongoDB Connected Successfully
+2026-05-26 17:44:13,812 | INFO | MongoDB Connected Successfully
+2026-05-26 17:57:27,922 | INFO | MongoDB Connected Successfully
+2026-05-26 17:57:28,955 | INFO | Loading AI Model...
+2026-05-26 17:57:31,841 | INFO | AI Model Loaded Successfully
+2026-05-26 17:59:07,317 | INFO | MongoDB Connected Successfully
+2026-05-26 17:59:07,835 | INFO | Loading AI Model...
+2026-05-26 17:59:09,138 | INFO | AI Model Loaded Successfully
+2026-05-26 18:20:07,208 | INFO | MongoDB Connected Successfully
+2026-05-26 18:20:08,687 | INFO | Loading AI Model...
+2026-05-26 18:20:11,023 | INFO | AI Model Loaded Successfully
+2026-05-26 18:20:11,130 | INFO | MongoDB Connected Successfully
+2026-05-26 18:20:11,155 | INFO | =======================================
+2026-05-26 18:20:11,155 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 18:20:11,155 | INFO | Enterprise Backend Running Successfully
+2026-05-26 18:20:11,155 | INFO | Realtime WebSocket System Active
+2026-05-26 18:20:11,155 | INFO | MongoDB Atlas Connected
+2026-05-26 18:20:11,155 | INFO | AI Monitoring Services Started
+2026-05-26 18:20:11,156 | INFO | =======================================
+2026-05-26 18:20:27,222 | INFO | Login attempt : partha@gmail.com
+2026-05-26 18:20:27,466 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Partha\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-26 18:20:27,828 | INFO | User login successful : partha@gmail.com
+2026-05-26 18:20:29,415 | INFO | New WebSocket client connected
+2026-05-26 18:20:29,644 | WARNING | WebSocket client disconnected
+2026-05-26 18:20:29,644 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:20:29,711 | INFO | New WebSocket client connected
+2026-05-26 18:20:50,441 | WARNING | WebSocket client disconnected
+2026-05-26 18:20:50,441 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:20:53,532 | INFO | New WebSocket client connected
+2026-05-26 18:20:53,611 | WARNING | WebSocket client disconnected
+2026-05-26 18:20:53,612 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:20:53,614 | INFO | New WebSocket client connected
+2026-05-26 18:24:25,468 | WARNING | WebSocket client disconnected
+2026-05-26 18:24:25,468 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:24:25,574 | WARNING | =======================================
+2026-05-26 18:24:25,574 | WARNING | SMART ROAD SAFETY AI PLATFORM STOPPED
+2026-05-26 18:24:25,574 | WARNING | Closing Enterprise Services
+2026-05-26 18:24:25,574 | WARNING | =======================================
+2026-05-26 18:35:41,658 | INFO | MongoDB Connected Successfully
+2026-05-26 18:35:43,034 | INFO | Loading AI Model...
+2026-05-26 18:35:46,014 | INFO | AI Model Loaded Successfully
+2026-05-26 18:35:46,128 | INFO | MongoDB Connected Successfully
+2026-05-26 18:35:46,527 | INFO | =======================================
+2026-05-26 18:35:46,527 | INFO | SMART ROAD SAFETY AI PLATFORM STARTED
+2026-05-26 18:35:46,527 | INFO | Enterprise Backend Running Successfully
+2026-05-26 18:35:46,527 | INFO | Realtime WebSocket System Active
+2026-05-26 18:35:46,527 | INFO | MongoDB Atlas Connected
+2026-05-26 18:35:46,527 | INFO | AI Monitoring Services Started
+2026-05-26 18:35:46,527 | INFO | PDF Reporting System Active
+2026-05-26 18:35:46,527 | INFO | =======================================
+2026-05-26 18:36:08,728 | INFO | Login attempt : partha@gmail.com
+2026-05-26 18:36:08,943 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Partha\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-26 18:36:09,319 | INFO | User login successful : partha@gmail.com
+2026-05-26 18:36:10,902 | INFO | New WebSocket client connected
+2026-05-26 18:36:11,187 | WARNING | WebSocket client disconnected
+2026-05-26 18:36:11,187 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:36:11,189 | INFO | New WebSocket client connected
+2026-05-26 18:36:29,515 | WARNING | WebSocket client disconnected
+2026-05-26 18:36:29,515 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:36:37,338 | INFO | New WebSocket client connected
+2026-05-26 18:36:37,437 | WARNING | WebSocket client disconnected
+2026-05-26 18:36:37,437 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:36:37,439 | INFO | New WebSocket client connected
+2026-05-26 18:36:38,572 | WARNING | WebSocket client disconnected
+2026-05-26 18:36:38,574 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:36:45,153 | INFO | New WebSocket client connected
+2026-05-26 18:36:45,244 | WARNING | WebSocket client disconnected
+2026-05-26 18:36:45,244 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:36:45,349 | INFO | New WebSocket client connected
+2026-05-26 18:54:29,305 | WARNING | WebSocket client disconnected
+2026-05-26 18:54:29,306 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:54:32,140 | INFO | Login attempt : partha@gmail.com
+2026-05-26 18:54:32,452 | INFO | User login successful : partha@gmail.com
+2026-05-26 18:54:34,047 | INFO | New WebSocket client connected
+2026-05-26 18:54:34,270 | WARNING | WebSocket client disconnected
+2026-05-26 18:54:34,270 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:54:34,273 | INFO | New WebSocket client connected
+2026-05-26 18:54:37,398 | WARNING | WebSocket client disconnected
+2026-05-26 18:54:37,399 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:54:37,489 | INFO | New WebSocket client connected
+2026-05-26 18:54:37,569 | WARNING | WebSocket client disconnected
+2026-05-26 18:54:37,570 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:54:37,574 | INFO | New WebSocket client connected
+2026-05-26 18:54:46,149 | WARNING | WebSocket client disconnected
+2026-05-26 18:54:46,150 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:54:46,157 | INFO | New WebSocket client connected
+2026-05-26 18:54:46,170 | WARNING | WebSocket client disconnected
+2026-05-26 18:54:46,171 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:54:46,180 | INFO | New WebSocket client connected
+2026-05-26 18:54:56,963 | WARNING | WebSocket client disconnected
+2026-05-26 18:54:56,963 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:54:56,972 | INFO | New WebSocket client connected
+2026-05-26 18:54:56,979 | WARNING | WebSocket client disconnected
+2026-05-26 18:54:56,980 | WARNING | WebSocket Client Disconnected
+2026-05-26 18:54:56,989 | INFO | New WebSocket client connected
+2026-05-26 19:00:40,005 | WARNING | WebSocket client disconnected
+2026-05-26 19:00:40,006 | WARNING | WebSocket Client Disconnected
+2026-05-26 19:00:54,659 | INFO | New WebSocket client connected
+2026-05-26 19:00:54,749 | WARNING | WebSocket client disconnected
+2026-05-26 19:00:54,749 | WARNING | WebSocket Client Disconnected
+2026-05-26 19:00:54,751 | INFO | New WebSocket client connected
+2026-05-26 19:01:06,797 | WARNING | WebSocket client disconnected
+2026-05-26 19:01:06,797 | WARNING | WebSocket Client Disconnected
+2026-05-26 19:01:06,803 | INFO | New WebSocket client connected
+2026-05-26 19:01:06,813 | WARNING | WebSocket client disconnected
+2026-05-26 19:01:06,813 | WARNING | WebSocket Client Disconnected
+2026-05-26 19:01:06,828 | INFO | New WebSocket client connected
+2026-05-26 19:02:14,153 | WARNING | WebSocket client disconnected
+2026-05-26 19:02:14,154 | WARNING | WebSocket Client Disconnected
+2026-05-26 19:02:14,328 | INFO | New WebSocket client connected
+2026-05-26 19:02:14,336 | WARNING | WebSocket client disconnected
+2026-05-26 19:02:14,337 | WARNING | WebSocket Client Disconnected
+2026-05-26 19:02:14,361 | INFO | New WebSocket client connected
+2026-05-26 19:02:17,859 | WARNING | WebSocket client disconnected
+2026-05-26 19:02:17,859 | WARNING | WebSocket Client Disconnected
+2026-05-26 19:02:17,866 | INFO | New WebSocket client connected
+2026-05-26 19:02:18,029 | WARNING | WebSocket client disconnected
+2026-05-26 19:02:18,029 | WARNING | WebSocket Client Disconnected
+2026-05-26 19:02:18,083 | INFO | New WebSocket client connected
+2026-05-26 19:03:00,603 | WARNING | WebSocket client disconnected
+2026-05-26 19:03:00,603 | WARNING | WebSocket Client Disconnected
+2026-05-26 22:03:34,924 | INFO | MongoDB Connected Successfully
+2026-05-26 22:03:46,095 | INFO | Loading AI Model...
+2026-05-26 22:04:13,173 | INFO | AI Model Loaded Successfully
+2026-05-26 22:04:14,222 | INFO | MongoDB Connected Successfully
+2026-05-26 22:04:14,231 | INFO | ========================================
+2026-05-26 22:04:14,233 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:04:14,233 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:04:14,233 | INFO | Realtime Analytics Enabled
+2026-05-26 22:04:14,233 | INFO | AI Video Processing Ready
+2026-05-26 22:04:14,233 | INFO | WebSocket Engine Active
+2026-05-26 22:04:14,235 | INFO | MongoDB Analytics Connected
+2026-05-26 22:04:14,235 | INFO | ========================================
+2026-05-26 22:16:11,592 | INFO | Enterprise AI Platform Shutdown
+2026-05-26 22:16:26,723 | INFO | MongoDB Connected Successfully
+2026-05-26 22:16:34,835 | INFO | Loading AI Model...
+2026-05-26 22:16:42,391 | INFO | AI Model Loaded Successfully
+2026-05-26 22:16:43,395 | INFO | MongoDB Connected Successfully
+2026-05-26 22:16:43,447 | INFO | ========================================
+2026-05-26 22:16:43,447 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:16:43,447 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:16:43,447 | INFO | Realtime Analytics Enabled
+2026-05-26 22:16:43,447 | INFO | AI Video Processing Ready
+2026-05-26 22:16:43,452 | INFO | WebSocket Engine Active
+2026-05-26 22:16:43,452 | INFO | MongoDB Analytics Connected
+2026-05-26 22:16:43,453 | INFO | ========================================
+2026-05-26 22:18:26,222 | INFO | Enterprise AI Platform Shutdown
+2026-05-26 22:18:29,330 | INFO | MongoDB Connected Successfully
+2026-05-26 22:18:30,193 | INFO | Loading AI Model...
+2026-05-26 22:18:33,509 | INFO | AI Model Loaded Successfully
+2026-05-26 22:18:34,156 | INFO | MongoDB Connected Successfully
+2026-05-26 22:18:34,214 | INFO | ========================================
+2026-05-26 22:18:34,214 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:18:34,214 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:18:34,223 | INFO | Realtime Analytics Enabled
+2026-05-26 22:18:34,224 | INFO | AI Video Processing Ready
+2026-05-26 22:18:34,231 | INFO | WebSocket Engine Active
+2026-05-26 22:18:34,231 | INFO | MongoDB Analytics Connected
+2026-05-26 22:18:34,231 | INFO | ========================================
+2026-05-26 22:19:52,574 | INFO | Enterprise AI Platform Shutdown
+2026-05-26 22:19:56,346 | INFO | MongoDB Connected Successfully
+2026-05-26 22:19:58,519 | INFO | Loading AI Model...
+2026-05-26 22:20:02,977 | INFO | AI Model Loaded Successfully
+2026-05-26 22:20:03,669 | INFO | MongoDB Connected Successfully
+2026-05-26 22:20:07,969 | INFO | ========================================
+2026-05-26 22:20:07,969 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:20:07,969 | INFO | Enterprise Monitoring Active
+2026-05-26 22:20:07,972 | INFO | Realtime AI Analytics Enabled
+2026-05-26 22:20:07,972 | INFO | Live Camera Streaming Enabled
+2026-05-26 22:20:07,972 | INFO | AI Video Processing Ready
+2026-05-26 22:20:07,972 | INFO | MongoDB Analytics Connected
+2026-05-26 22:20:07,975 | INFO | ========================================
+2026-05-26 22:21:11,626 | INFO | Enterprise AI Platform Shutdown
+2026-05-26 22:21:15,164 | INFO | MongoDB Connected Successfully
+2026-05-26 22:21:16,723 | INFO | Loading AI Model...
+2026-05-26 22:21:22,304 | INFO | AI Model Loaded Successfully
+2026-05-26 22:21:23,772 | INFO | MongoDB Connected Successfully
+2026-05-26 22:21:28,039 | INFO | ========================================
+2026-05-26 22:21:28,041 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:21:28,041 | INFO | Enterprise Monitoring Active
+2026-05-26 22:21:28,042 | INFO | Realtime AI Analytics Enabled
+2026-05-26 22:21:28,042 | INFO | Live Camera Streaming Enabled
+2026-05-26 22:21:28,042 | INFO | AI Video Processing Ready
+2026-05-26 22:21:28,042 | INFO | MongoDB Analytics Connected
+2026-05-26 22:21:28,042 | INFO | ========================================
+2026-05-26 22:23:56,090 | INFO | Enterprise AI Platform Shutdown
+2026-05-26 22:24:02,200 | INFO | MongoDB Connected Successfully
+2026-05-26 22:24:05,387 | INFO | Loading AI Model...
+2026-05-26 22:24:11,870 | INFO | AI Model Loaded Successfully
+2026-05-26 22:24:12,867 | INFO | MongoDB Connected Successfully
+2026-05-26 22:24:17,327 | INFO | ========================================
+2026-05-26 22:24:17,327 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:24:17,327 | INFO | Enterprise Monitoring Active
+2026-05-26 22:24:17,329 | INFO | Realtime AI Analytics Enabled
+2026-05-26 22:24:17,329 | INFO | Live Camera Streaming Enabled
+2026-05-26 22:24:17,329 | INFO | AI Video Processing Ready
+2026-05-26 22:24:17,329 | INFO | MongoDB Analytics Connected
+2026-05-26 22:24:17,329 | INFO | ========================================
+2026-05-26 22:35:51,226 | INFO | Enterprise AI Platform Shutdown
+2026-05-26 22:35:54,077 | INFO | MongoDB Connected Successfully
+2026-05-26 22:35:54,910 | INFO | Loading AI Model...
+2026-05-26 22:35:56,853 | INFO | AI Model Loaded Successfully
+2026-05-26 22:35:57,080 | INFO | MongoDB Connected Successfully
+2026-05-26 22:35:58,613 | INFO | ========================================
+2026-05-26 22:35:58,613 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:35:58,613 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:35:58,613 | INFO | Realtime Surveillance Active
+2026-05-26 22:35:58,616 | INFO | AI Detection Engine Running
+2026-05-26 22:35:58,616 | INFO | Video Processing Ready
+2026-05-26 22:35:58,616 | INFO | MongoDB Connected
+2026-05-26 22:35:58,616 | INFO | WebSocket System Active
+2026-05-26 22:35:58,616 | INFO | ========================================
+2026-05-26 22:37:50,874 | INFO | Login attempt : partha@gmail.com
+2026-05-26 22:37:51,324 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Partha\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-26 22:37:52,375 | INFO | User login successful : partha@gmail.com
+2026-05-26 22:41:21,319 | INFO | AI Platform Shutdown
+2026-05-26 22:41:25,787 | INFO | MongoDB Connected Successfully
+2026-05-26 22:41:26,605 | INFO | Loading AI Model...
+2026-05-26 22:41:30,642 | INFO | AI Model Loaded Successfully
+2026-05-26 22:41:32,497 | INFO | ========================================
+2026-05-26 22:41:32,497 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:41:32,497 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:41:32,498 | INFO | Realtime Surveillance Active
+2026-05-26 22:41:32,499 | INFO | AI Detection Engine Running
+2026-05-26 22:41:32,499 | INFO | Video Processing Ready
+2026-05-26 22:41:32,500 | INFO | MongoDB Connected
+2026-05-26 22:41:32,500 | INFO | WebSocket System Active
+2026-05-26 22:41:32,500 | INFO | ========================================
+2026-05-26 22:43:45,671 | INFO | AI Platform Shutdown
+2026-05-26 22:43:49,898 | INFO | MongoDB Connected Successfully
+2026-05-26 22:43:50,755 | INFO | Loading AI Model...
+2026-05-26 22:43:52,592 | INFO | AI Model Loaded Successfully
+2026-05-26 22:43:54,240 | INFO | ========================================
+2026-05-26 22:43:54,240 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:43:54,240 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:43:54,240 | INFO | Realtime Surveillance Active
+2026-05-26 22:43:54,242 | INFO | AI Detection Engine Running
+2026-05-26 22:43:54,242 | INFO | Video Processing Ready
+2026-05-26 22:43:54,242 | INFO | MongoDB Connected
+2026-05-26 22:43:54,242 | INFO | WebSocket System Active
+2026-05-26 22:43:54,242 | INFO | ========================================
+2026-05-26 22:43:54,788 | INFO | AI Platform Shutdown
+2026-05-26 22:43:58,063 | INFO | MongoDB Connected Successfully
+2026-05-26 22:43:59,545 | INFO | Loading AI Model...
+2026-05-26 22:44:05,076 | INFO | AI Model Loaded Successfully
+2026-05-26 22:44:09,663 | INFO | ========================================
+2026-05-26 22:44:09,663 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:44:09,663 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:44:09,666 | INFO | Realtime Surveillance Active
+2026-05-26 22:44:09,667 | INFO | AI Detection Engine Running
+2026-05-26 22:44:09,669 | INFO | Video Processing Ready
+2026-05-26 22:44:09,669 | INFO | MongoDB Connected
+2026-05-26 22:44:09,671 | INFO | WebSocket System Active
+2026-05-26 22:44:09,672 | INFO | ========================================
+2026-05-26 22:44:46,950 | INFO | AI Platform Shutdown
+2026-05-26 22:44:51,449 | INFO | MongoDB Connected Successfully
+2026-05-26 22:44:53,615 | INFO | Loading AI Model...
+2026-05-26 22:44:58,844 | INFO | AI Model Loaded Successfully
+2026-05-26 22:45:02,457 | INFO | ========================================
+2026-05-26 22:45:02,460 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:45:02,461 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:45:02,461 | INFO | Realtime Surveillance Active
+2026-05-26 22:45:02,462 | INFO | AI Detection Engine Running
+2026-05-26 22:45:02,464 | INFO | Video Processing Ready
+2026-05-26 22:45:02,464 | INFO | MongoDB Connected
+2026-05-26 22:45:02,464 | INFO | WebSocket System Active
+2026-05-26 22:45:02,464 | INFO | ========================================
+2026-05-26 22:45:07,851 | INFO | MongoDB Connected Successfully
+2026-05-26 22:45:08,898 | INFO | Loading AI Model...
+2026-05-26 22:45:10,718 | INFO | AI Model Loaded Successfully
+2026-05-26 22:45:12,291 | INFO | ========================================
+2026-05-26 22:45:12,291 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:45:12,291 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:45:12,291 | INFO | Realtime Surveillance Active
+2026-05-26 22:45:12,292 | INFO | AI Detection Engine Running
+2026-05-26 22:45:12,292 | INFO | Video Processing Ready
+2026-05-26 22:45:12,292 | INFO | MongoDB Connected
+2026-05-26 22:45:12,292 | INFO | WebSocket System Active
+2026-05-26 22:45:12,292 | INFO | ========================================
+2026-05-26 22:46:49,502 | INFO | AI Platform Shutdown
+2026-05-26 22:46:53,803 | INFO | MongoDB Connected Successfully
+2026-05-26 22:46:55,862 | INFO | Loading AI Model...
+2026-05-26 22:47:00,764 | INFO | AI Model Loaded Successfully
+2026-05-26 22:47:05,053 | INFO | ========================================
+2026-05-26 22:47:05,053 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:47:05,055 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:47:05,055 | INFO | Realtime Surveillance Active
+2026-05-26 22:47:05,055 | INFO | AI Detection Engine Running
+2026-05-26 22:47:05,055 | INFO | Video Processing Ready
+2026-05-26 22:47:05,058 | INFO | MongoDB Connected
+2026-05-26 22:47:05,059 | INFO | WebSocket System Active
+2026-05-26 22:47:05,059 | INFO | ========================================
+2026-05-26 22:48:20,335 | INFO | AI Platform Shutdown
+2026-05-26 22:48:22,983 | INFO | MongoDB Connected Successfully
+2026-05-26 22:48:23,820 | INFO | Loading AI Model...
+2026-05-26 22:48:25,499 | INFO | AI Model Loaded Successfully
+2026-05-26 22:48:27,091 | INFO | ========================================
+2026-05-26 22:48:27,091 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:48:27,091 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:48:27,092 | INFO | Realtime Surveillance Active
+2026-05-26 22:48:27,092 | INFO | AI Detection Engine Running
+2026-05-26 22:48:27,092 | INFO | Video Processing Ready
+2026-05-26 22:48:27,092 | INFO | MongoDB Connected
+2026-05-26 22:48:27,093 | INFO | WebSocket System Active
+2026-05-26 22:48:27,094 | INFO | ========================================
+2026-05-26 22:48:29,768 | INFO | MongoDB Connected Successfully
+2026-05-26 22:48:30,692 | INFO | Loading AI Model...
+2026-05-26 22:48:32,365 | INFO | AI Model Loaded Successfully
+2026-05-26 22:48:33,901 | INFO | ========================================
+2026-05-26 22:48:33,902 | INFO | SMART ROAD SAFETY AI PLATFORM
+2026-05-26 22:48:33,902 | INFO | Enterprise AI Monitoring Started
+2026-05-26 22:48:33,904 | INFO | Realtime Surveillance Active
+2026-05-26 22:48:33,906 | INFO | AI Detection Engine Running
+2026-05-26 22:48:33,908 | INFO | Video Processing Ready
+2026-05-26 22:48:33,908 | INFO | MongoDB Connected
+2026-05-26 22:48:33,910 | INFO | WebSocket System Active
+2026-05-26 22:48:33,910 | INFO | ========================================
+2026-05-26 22:52:45,708 | INFO | AI Platform Shutdown
+2026-05-26 22:52:48,135 | INFO | MongoDB Connected Successfully

@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pymongo
+pydantic
+python-dotenv
+joblib
+pandas
+numpy
+catboost
+scikit-learn
+python-multipart
+passlib[bcrypt]
+pyjwt
+websockets

@@ -1,0 +1,640 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* =====================================================
+   ROOT
+===================================================== */
+
+:root {
+
+    font-family:
+        Inter,
+        system-ui,
+        sans-serif;
+
+    color-scheme: dark;
+
+    background: #000000;
+
+    --primary-red: #ef4444;
+
+    --secondary-red: #b91c1c;
+
+    --enterprise-bg: #050505;
+
+    --enterprise-card: rgba(255,255,255,0.05);
+
+    --enterprise-border: rgba(255,255,255,0.08);
+
+    --enterprise-text: #ffffff;
+
+    --enterprise-muted: #71717a;
+}
+
+
+/* =====================================================
+   GLOBAL
+===================================================== */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    background: #000000;
+
+    color: white;
+
+    overflow-x: hidden;
+
+    min-height: 100vh;
+
+    font-family:
+        Inter,
+        sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* =====================================================
+   APP
+===================================================== */
+
+#root {
+
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+
+    background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background:
+        linear-gradient(
+            to bottom,
+            #ef4444,
+            #991b1b
+        );
+
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background:
+        linear-gradient(
+            to bottom,
+            #f87171,
+            #b91c1c
+        );
+}
+
+
+/* =====================================================
+   SELECTION
+===================================================== */
+
+::selection {
+
+    background: rgba(239,68,68,0.3);
+
+    color: white;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+input,
+textarea,
+select {
+
+    background: rgba(255,255,255,0.03);
+
+    color: white;
+
+    outline: none;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+
+    border-color: rgba(239,68,68,0.6);
+
+    box-shadow:
+        0 0 0 4px rgba(239,68,68,0.08);
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+button {
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease,
+        background 0.3s ease;
+}
+
+button:active {
+
+    transform: scale(0.97);
+}
+
+
+/* =====================================================
+   GLASSMORPHISM
+===================================================== */
+
+.glass {
+
+    background: rgba(255,255,255,0.05);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+
+.glass-dark {
+
+    background: rgba(0,0,0,0.35);
+
+    backdrop-filter: blur(25px);
+
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+
+/* =====================================================
+   ENTERPRISE CARDS
+===================================================== */
+
+.enterprise-card {
+
+    background: rgba(255,255,255,0.04);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 2rem;
+
+    backdrop-filter: blur(24px);
+
+    transition: all 0.3s ease;
+}
+
+.enterprise-card:hover {
+
+    border-color: rgba(239,68,68,0.25);
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   GRADIENTS
+===================================================== */
+
+.red-gradient {
+
+    background:
+        linear-gradient(
+            135deg,
+            #ef4444,
+            #991b1b
+        );
+}
+
+
+.dark-gradient {
+
+    background:
+        linear-gradient(
+            180deg,
+            #0a0a0a,
+            #000000
+        );
+}
+
+
+.cyber-gradient {
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(239,68,68,0.15),
+            rgba(6,182,212,0.15)
+        );
+}
+
+
+/* =====================================================
+   GLOW EFFECTS
+===================================================== */
+
+.red-glow {
+
+    box-shadow:
+        0 0 40px rgba(239,68,68,0.25);
+}
+
+
+.cyan-glow {
+
+    box-shadow:
+        0 0 40px rgba(6,182,212,0.25);
+}
+
+
+.green-glow {
+
+    box-shadow:
+        0 0 40px rgba(34,197,94,0.25);
+}
+
+
+/* =====================================================
+   TEXT GRADIENTS
+===================================================== */
+
+.text-gradient {
+
+    background:
+        linear-gradient(
+            to right,
+            #ffffff,
+            #ef4444
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+@keyframes pulseGlow {
+
+    0% {
+
+        opacity: 0.5;
+
+        transform: scale(1);
+    }
+
+    50% {
+
+        opacity: 1;
+
+        transform: scale(1.03);
+    }
+
+    100% {
+
+        opacity: 0.5;
+
+        transform: scale(1);
+    }
+}
+
+
+@keyframes floatAnimation {
+
+    0% {
+
+        transform: translateY(0px);
+    }
+
+    50% {
+
+        transform: translateY(-10px);
+    }
+
+    100% {
+
+        transform: translateY(0px);
+    }
+}
+
+
+@keyframes borderGlow {
+
+    0% {
+
+        border-color:
+            rgba(239,68,68,0.1);
+    }
+
+    50% {
+
+        border-color:
+            rgba(239,68,68,0.4);
+    }
+
+    100% {
+
+        border-color:
+            rgba(239,68,68,0.1);
+    }
+}
+
+
+@keyframes radar {
+
+    0% {
+
+        transform: scale(0.8);
+
+        opacity: 0.8;
+    }
+
+    100% {
+
+        transform: scale(2.5);
+
+        opacity: 0;
+    }
+}
+
+
+@keyframes shimmer {
+
+    0% {
+
+        background-position: -1000px 0;
+    }
+
+    100% {
+
+        background-position: 1000px 0;
+    }
+}
+
+
+/* =====================================================
+   UTILITY ANIMATIONS
+===================================================== */
+
+.animate-float {
+
+    animation:
+        floatAnimation 4s ease-in-out infinite;
+}
+
+
+.animate-glow {
+
+    animation:
+        pulseGlow 3s infinite;
+}
+
+
+.animate-border {
+
+    animation:
+        borderGlow 3s infinite;
+}
+
+
+.animate-radar {
+
+    animation:
+        radar 2s infinite;
+}
+
+
+/* =====================================================
+   SHIMMER
+===================================================== */
+
+.shimmer {
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.03) 25%,
+            rgba(255,255,255,0.08) 50%,
+            rgba(255,255,255,0.03) 75%
+        );
+
+    background-size: 1000px 100%;
+
+    animation:
+        shimmer 2s infinite linear;
+}
+
+
+/* =====================================================
+   DASHBOARD GRID
+===================================================== */
+
+.dashboard-grid {
+
+    display: grid;
+
+    gap: 1.5rem;
+}
+
+
+/* =====================================================
+   STATUS DOTS
+===================================================== */
+
+.status-online {
+
+    background: #22c55e;
+
+    box-shadow:
+        0 0 20px rgba(34,197,94,0.6);
+}
+
+
+.status-warning {
+
+    background: #facc15;
+
+    box-shadow:
+        0 0 20px rgba(250,204,21,0.6);
+}
+
+
+.status-danger {
+
+    background: #ef4444;
+
+    box-shadow:
+        0 0 20px rgba(239,68,68,0.6);
+}
+
+
+/* =====================================================
+   ENTERPRISE BLUR
+===================================================== */
+
+.enterprise-blur {
+
+    backdrop-filter: blur(25px);
+}
+
+
+/* =====================================================
+   IMAGE OPTIMIZATION
+===================================================== */
+
+img {
+
+    user-select: none;
+
+    -webkit-user-drag: none;
+}
+
+
+/* =====================================================
+   LINKS
+===================================================== */
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1024px) {
+
+    .hide-tablet {
+
+        display: none;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .hide-mobile {
+
+        display: none;
+    }
+
+    body {
+
+        font-size: 14px;
+    }
+}
+
+
+/* =====================================================
+   LOADING SCREEN
+===================================================== */
+
+.loading-screen {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: black;
+}
+
+
+/* =====================================================
+   ENTERPRISE OVERLAY
+===================================================== */
+
+.enterprise-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(239,68,68,0.08),
+            transparent 40%
+        );
+}
+
+
+/* =====================================================
+   TERMINAL TEXT
+===================================================== */
+
+.terminal-text {
+
+    font-family:
+        "Courier New",
+        monospace;
+}
+
+
+/* =====================================================
+   LIVE DOT
+===================================================== */
+
+.live-dot {
+
+    width: 10px;
+
+    height: 10px;
+
+    border-radius: 999px;
+
+    background: #22c55e;
+
+    animation:
+        pulseGlow 2s infinite;
+}
